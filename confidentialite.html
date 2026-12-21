@@ -3,7 +3,7 @@
 de confidentialité — Route
 Contée</title><link rel="stylesheet" href="style.css"></head><body>
 <h1 class="titre">Politique de confidentialité — Route Contée</h1>
-<p><em>Version 1.2 — en vigueur au 20 décembre 2026</em></p>
+<p><em>Version 1.3 — en vigueur au 22 décembre 2026</em></p>
 <p>Route Contée est une application de guide audio pour la voiture. Elle
 raconte les lieux que vous traversez. Cette politique explique quelles
 données nous utilisons, pourquoi, combien de temps et quels sont vos
@@ -101,6 +101,36 @@ de tourisme)</td>
 <td>Nos serveurs</td>
 <td>Données anonymes, sans limite</td>
 </tr>
+<tr class="even">
+<td>Point infos du jour : position de départ du trajet (et d’arrivée le
+cas échéant), rubriques choisies, équipes suivies</td>
+<td>Préparer votre point infos (météo, commune, agenda du département,
+titres d’actualité)</td>
+<td>Exécution du service que vous demandez</td>
+<td>Nos serveurs ; la position, arrondie, est transmise à l’API Géo de
+l’État (environ 1 km) et à Open-Meteo (environ 10 km), sans votre nom ni
+votre compte</td>
+<td>La position n’est pas conservée ; le texte personnel du jour
+(commune, météo) est effacé après 2 jours</td>
+</tr>
+<tr class="odd">
+<td>« Mes sources » : nom et adresse des flux d’actualité que vous
+ajoutez, résumé de leurs derniers titres</td>
+<td>Vous lire un résumé de vos propres sources dans le point infos</td>
+<td>Exécution du service que vous demandez</td>
+<td>Nos serveurs ; seuls les titres publics du flux sont envoyés à
+Gemini pour le résumé, sans votre identité</td>
+<td>Sources : jusqu’à ce que vous les supprimiez ou jusqu’à la
+suppression du compte ; résumé effacé après 24 heures</td>
+</tr>
+<tr class="even">
+<td>Statistiques du point infos : date, rubriques demandées,
+département, écouté jusqu’au bout ou passé (jamais le contenu)</td>
+<td>Mesurer l’usage du point infos et l’améliorer</td>
+<td>Intérêt légitime</td>
+<td>Nos serveurs, liées à votre compte</td>
+<td>13 mois, ou jusqu’à la suppression du compte</td>
+</tr>
 <tr class="odd">
 <td>Retours des testeurs (réponses aux questionnaires)</td>
 <td>Améliorer l’application avant sa sortie</td>
@@ -142,6 +172,13 @@ Gemini) le nom et la description publique d’un lieu, jamais votre
 position précise ni votre identité. Nous utilisons l’offre payante de ce
 service, dont les conditions excluent l’utilisation de ces données pour
 entraîner les modèles.</p>
+<p>Pour le point infos du jour, Gemini reçoit aussi les informations
+publiques de l’agenda d’un département et, si vous utilisez « Mes
+sources », les titres publics de vos flux d’actualité, afin d’en écrire
+un court résumé. Jamais votre position ni votre identité.</p>
+<p>Les titres d’actualité appartiennent à leurs médias : ils sont cités
+avec le nom du média et un lien vers l’article. Aucun article n’est
+reproduit.</p>
 <h1 id="qui-reçoit-vos-données">4. Qui reçoit vos données ?</h1>
 <p>Seuls nos prestataires techniques et les services nécessaires au
 fonctionnement de l’application, chacun pour sa mission :</p>
@@ -159,13 +196,24 @@ itinéraires ; reçoit le départ, les étapes et l’arrivée.</li>
 reçoit le texte cherché et la position.</li>
 <li><strong>OpenStreetMap</strong> : affichage des cartes ; reçoit la
 zone de carte affichée.</li>
+<li><strong>API Géo de l’État</strong> (geo.api.gouv.fr) : trouve la
+commune et le département pour le point infos ; reçoit, de nos serveurs,
+une position arrondie à environ 1 km.</li>
+<li><strong>Open-Meteo</strong> (api.open-meteo.com) : météo du point
+infos ; reçoit, de nos serveurs, une position arrondie à environ
+10 km.</li>
+<li><strong>Médias et sources d’actualité</strong> (y compris celles que
+vous ajoutez dans « Mes sources ») : leurs flux publics sont lus par nos
+serveurs, qui ne leur transmettent rien sur vous. Si vous touchez « Lire
+l’article », la page du média s’ouvre dans votre navigateur.</li>
 <li><strong>Service de reconnaissance vocale de votre téléphone</strong>
 (en général Google) : peut recevoir votre voix quand l’application vous
 écoute.</li>
 <li><strong>Waze, Google Maps</strong> : seulement si vous choisissez
 d’y ouvrir un itinéraire ; la destination leur est alors transmise.</li>
 </ul>
-<p>Wikipédia, OSRM, Photon et OpenStreetMap reçoivent aussi, comme tout
+<p>Wikipédia, OSRM, Photon, OpenStreetMap et les médias dont vous
+ouvrez un article reçoivent aussi, comme tout
 site consulté, l’adresse IP de votre téléphone. Nous ne leur
 transmettons ni votre nom, ni votre e-mail, ni votre compte.</p>
 <p>Certains de ces prestataires peuvent traiter des données hors de
