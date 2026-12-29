@@ -3,7 +3,7 @@
 de confidentialité — Route
 Contée</title><link rel="stylesheet" href="style.css"></head><body>
 <h1 class="titre">Politique de confidentialité — Route Contée</h1>
-<p><em>Version 2.0 — 29 décembre 2026</em></p>
+<p><em>Version 2.1 — 29 décembre 2026</em></p>
 <p>Route Contée est une application de guide audio pour la voiture. Elle
 raconte les lieux que vous traversez. Cette politique explique quelles
 données nous utilisons, pourquoi, combien de temps, avec qui elles sont
@@ -164,7 +164,7 @@ tentatives de codes au hasard</td>
 <td>Empreinte : tant que nous proposons un essai gratuit, même après la suppression du compte ; codes erronés : jusqu’à la suppression du compte</td>
 </tr>
 <tr class="even">
-<td>Compteurs d’utilisation des fonctions d’IA</td>
+<td>Compteurs d’utilisation des fonctions d’IA et des cartes (un nombre par jour, sans position ni adresse)</td>
 <td>Appliquer les limites de chaque formule</td>
 <td>Exécution du contrat</td>
 <td>Nos serveurs</td>
@@ -235,15 +235,25 @@ récits).</li>
 <li><strong>Wikipédia / Wikimedia</strong> : lecture des informations
 publiques sur les lieux ; reçoit la position pour trouver les lieux
 proches.</li>
-<li><strong>OSRM</strong> (router.project-osrm.org) : calcul des
-itinéraires ; reçoit le départ, les étapes et l’arrivée.</li>
-<li><strong>Photon</strong> (photon.komoot.io) : recherche d’adresses ;
-reçoit le texte cherché et la position.</li>
-<li><strong>OpenStreetMap</strong> : affichage des cartes ; reçoit la
-zone de carte affichée.</li>
+<li><strong>Geoapify</strong> (Keptago Ltd, Chypre ; machines dans
+l’Union européenne) : calcul des itinéraires, recherche d’adresses et de
+lieux de pause ; reçoit, de nos serveurs, le départ, les étapes et
+l’arrivée, ou le texte cherché et la position. Il ne reçoit ni l’adresse
+IP de votre téléphone, ni votre compte. Il garde les demandes 24 heures
+en général, 2 mois au plus.</li>
+<li><strong>OSRM</strong> (router.project-osrm.org) et
+<strong>Photon</strong> (photon.komoot.io) : services de secours si
+Geoapify ne répond pas ; ils reçoivent alors les mêmes informations,
+directement de votre téléphone. Photon donne aussi la commune où vous
+roulez hors de France, ou si l’API Géo ne répond pas.</li>
+<li><strong>IGN</strong> (data.geopf.fr, service public de l’État) :
+affichage des cartes ; reçoit la zone de carte affichée.</li>
+<li><strong>OpenStreetMap</strong> : affichage des cartes hors de France,
+ou si l’IGN ne répond pas ; reçoit alors la zone de carte affichée.</li>
 <li><strong>API Géo de l’État</strong> (geo.api.gouv.fr) : trouve la
-commune et le département pour le point infos ; reçoit, de nos serveurs,
-une position arrondie à environ 1 km.</li>
+commune, le département et la région où vous roulez ; reçoit, de votre
+téléphone, votre position arrondie à environ 100 m, et de nos serveurs,
+pour le point infos, une position arrondie à environ 1 km.</li>
 <li><strong>Open-Meteo</strong> (api.open-meteo.com) : météo du point
 infos ; reçoit, de nos serveurs, une position arrondie à environ
 10 km.</li>
@@ -261,7 +271,7 @@ les carburants, seul le département est demandé. Si vous touchez
 d’y ouvrir un itinéraire ; la destination leur est alors transmise et
 leurs propres règles s’appliquent.</li>
 </ul>
-<p>Wikipédia, OSRM, Photon, OpenStreetMap et les médias dont vous
+<p>Wikipédia, OSRM, Photon, l’IGN, l’API Géo, OpenStreetMap et les médias dont vous
 ouvrez un article reçoivent aussi, comme tout
 site consulté, l’adresse IP de votre téléphone. Nous ne leur
 transmettons ni votre nom, ni votre e-mail, ni votre compte.</p>
@@ -312,5 +322,5 @@ secrète n’est stockée dans l’application.</p>
 l’application propose de nouvelles fonctions. En cas de changement
 important, vous serez prévenu dans l’application avant son entrée en
 vigueur.</p>
-<p class="version-bas"><small>Version 2.0 — 29 décembre 2026</small></p>
+<p class="version-bas"><small>Version 2.1 — 29 décembre 2026</small></p>
 <p style="margin-top:3em;font-size:.85em"><a href="index.html">Accueil</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgu.html">CGU</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="suppression-compte.html">Supprimer son compte</a></p></body></html>
